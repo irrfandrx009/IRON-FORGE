@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Forge Fitness | Men's Fitness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand">IRON FORGE</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">
+        Menu
+      </button>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <a href="#programs">Programs</a>
+        <a href="#nutrition">Nutrition</a>
+        <a href="#results">Results</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-small" href="#contact">Join Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">MEN'S PERFORMANCE COACHING</p>
+          <h1>Build Strength, Burn Fat, Own Every Day</h1>
+          <p class="lead">
+            Structured training and nutrition plans for men who want serious,
+            measurable results without guesswork.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#programs">Explore Programs</a>
+            <a class="btn btn-outline" href="#contact">Start Coaching</a>
+          </div>
+          <ul class="hero-points">
+            <li>Custom gym or home workouts</li>
+            <li>Weekly progress check-ins</li>
+            <li>Simple meal strategy</li>
+          </ul>
+        </div>
+        <div class="hero-card reveal delay-1">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80"
+            alt="Man training with dumbbells in gym"
+          >
+          <h2>12 Week Transformation</h2>
+          <p>Average client outcomes:</p>
+          <div class="stats">
+            <div><strong>-8kg</strong><span>Body Fat</span></div>
+            <div><strong>+22%</strong><span>Strength</span></div>
+            <div><strong>94%</strong><span>Consistency</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section">
+      <div class="container">
+        <h2>Training Programs</h2>
+        <p class="section-text">
+          Choose your primary goal and get a proven plan built for your schedule.
+        </p>
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Lean Muscle</h3>
+            <p>Hypertrophy-focused split with progressive overload tracking.</p>
+          </article>
+          <article class="card reveal delay-1">
+            <h3>Fat Loss</h3>
+            <p>Strength + conditioning blocks to maximize fat loss and energy.</p>
+          </article>
+          <article class="card reveal delay-2">
+            <h3>Athletic Build</h3>
+            <p>Power, mobility, and speed for a stronger, sharper physique.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nutrition" class="section alt">
+      <div class="container">
+        <h2>Nutrition That Fits Real Life</h2>
+        <p class="section-text reveal">
+          No crash diets. Just high-protein templates, macro guidance, and flexible
+          meal planning you can sustain.
+        </p>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="container">
+        <h2>Client Results</h2>
+        <div class="cards testimonials">
+          <article class="card reveal">
+            <p>"Dropped 11kg, added visible muscle, and feel stronger at 35 than ever."</p>
+            <span>- Aditya, 35</span>
+          </article>
+          <article class="card reveal delay-1">
+            <p>"Training is simple and intense. I finally stayed consistent for months."</p>
+            <span>- Rohan, 29</span>
+          </article>
+          <article class="card reveal delay-2">
+            <p>"My posture, confidence, and stamina all improved in 10 weeks."</p>
+            <span>- Kunal, 32</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section cta">
+      <div class="container">
+        <h2>Start Your Transformation</h2>
+        <p class="section-text">
+          Book a free consultation and get your personalized fitness roadmap.
+        </p>
+        <form class="contact-form reveal" id="contactForm">
+          <label for="name" class="visually-hidden">Name</label>
+          <input id="name" type="text" placeholder="Your Name" required>
+          <label for="email" class="visually-hidden">Email</label>
+          <input id="email" type="email" placeholder="Your Email" required>
+          <label for="goal" class="visually-hidden">Goal</label>
+          <select id="goal" required>
+            <option value="">Select Your Goal</option>
+            <option>Build Muscle</option>
+            <option>Lose Fat</option>
+            <option>Improve Athletic Performance</option>
+          </select>
+          <button class="btn" type="submit">Book Consultation</button>
+        </form>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Iron Forge Fitness. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
